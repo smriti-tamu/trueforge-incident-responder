@@ -57,11 +57,21 @@ The repo also includes a sample monitoring MCP server:
 
 That server exposes a read-only `get_alert(alert_id)` tool that returns mocked alert data for the incident workflow.
 
+## Qodo
+
+Qodo repository configuration lives in [`.pr_agent.toml`](/Users/smritis/Documents/ChatGPT/trueforge-incident-responder/.pr_agent.toml).
+
+This enables the GitHub PR review commands:
+
+- `/agentic_describe`
+- `/agentic_review`
+
 ## Project Files
 
 - `agent/agent.json` - agent skeleton and MCP wiring
 - `agent/SYSTEM_PROMPT.md` - incident-response system prompt
 - `src/mcp_servers/monitoring/server.py` - sample monitoring MCP server
+- `.pr_agent.toml` - Qodo repository configuration
 
 ## Notes
 
